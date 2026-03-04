@@ -1,0 +1,15 @@
+{
+  "ipfs_api_host": "127.0.0.1",
+  "ipfs_api_port": 5001,
+  "ipfs_gateway_port": 8080,
+  "cache_max_gb": 2.0,
+  "auto_delete_threshold": 10,
+  "tit_for_tat_ratio": 0.8,
+  "dht_poll_interval": 300,
+  "vps_enabled": true,
+  "vps_host": "66.154.110.9",
+  "vps_ssh_port": 22,
+  "vps_user": "root",
+  "vps_key_path": "",
+  "vps_storage_max_gb": 10
+}
